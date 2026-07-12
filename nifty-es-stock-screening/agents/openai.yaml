@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nifty ES Stock Screening"
+  short_description: "Screen weekly technicals, breakouts, and relative strength"
+  default_prompt: "Use $nifty-es-stock-screening to screen the local Nifty Elasticsearch indices, handle technical or breakout-style stock scans, enrich matches with fundamentals, and include broad-market, sector, and industry-leader relative performance in the output table when relevant."

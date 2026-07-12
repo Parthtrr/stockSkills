@@ -1,0 +1,4 @@
+interface:
+  display_name: "News Stock"
+  short_description: "Latest stock news and analyst ratings"
+  default_prompt: "Use $news-stock to research the latest company, analyst ratings, sector, market, and geopolitical news affecting a stock, rate each item and each bucket as strongly positive, positive, neutral, negative, or strongly negative, and summarize the likely price impact with citations."

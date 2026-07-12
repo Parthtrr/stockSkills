@@ -1,0 +1,4 @@
+interface:
+  display_name: "Index Constituent Workbook"
+  short_description: "Build a selected-index screening workbook"
+  default_prompt: "Use $index-constituent-workbook with an input .xlsx path and the indices to include."

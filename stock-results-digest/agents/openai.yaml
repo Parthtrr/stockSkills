@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stock Results Digest"
+  short_description: "Find results-out stocks and build Screener-verified result files"
+  default_prompt: "Use $stock-results-digest to find which stocks have results out today or on a specified date, then generate per-stock result files under the bundled scripts/StockResultScreener/results/YYYY-MM-DD directory with Screener.in quarterly metrics when the latest quarter is visible there, plus cleaned result text and an image-model prompt."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TradingView Index Breakouts"
+  short_description: "Find breakouts in custom index baskets"
+  default_prompt: "Use $tradingview-index-breakouts to check one index workbook for breakouts above resistance."

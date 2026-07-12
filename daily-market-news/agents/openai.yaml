@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Market News"
+  short_description: "Rank daily market and stock news by importance"
+  default_prompt: "Use $daily-market-news to fetch today's most important market, geopolitical, results, corporate-action, and next-session-relevant carry-over news, rank it from most to least important, and flag the top 3 items for a deeper dive."

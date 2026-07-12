@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sectoral Index Workbook"
+  short_description: "Build union sectoral stock workbooks"
+  default_prompt: "Use $sectoral-index-workbook to build the union workbook for NIFTY IT and its Screener category."
